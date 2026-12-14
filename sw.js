@@ -1,4 +1,4 @@
-const CACHE = 'plan-james-london-2027-vxb6e-e05d4b4e05';
+const CACHE = 'plan-james-london-2027-w78xx-7d3818a3a3';
 const PRECACHE = ['/', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE).catch(()=>{})).then(()=>self.skipWaiting()));
